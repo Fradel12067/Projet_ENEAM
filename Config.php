@@ -6,10 +6,10 @@
 
 session_start();
 
-$host     = "localhost";
-$dbname   = "gestion_eneam";
-$user     = "root";
-$password = ""; // Laisse vide si tu n'as pas mis de mot de passe MySQL sur XAMPP
+$host     = "sql210.infinityfree.com";
+$dbname   = "if0_42103846_XXX";
+$user     = "if0_42103846";
+$password = "l1A1rJD1Dwb"; 
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8", $user, $password);
