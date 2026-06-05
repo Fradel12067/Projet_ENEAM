@@ -7,7 +7,7 @@
 session_start();
 
 $host     = "sql210.infinityfree.com";
-$dbname   = "if0_42103846_XXX";
+$dbname   = "if0_42103846_gestion_eneam";
 $user     = "if0_42103846";
 $password = "l1A1rJD1Dwb"; 
 
